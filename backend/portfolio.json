@@ -1,0 +1,100 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "name": "GlowUp",
+      "category": "SaaS",
+      "description": "AI-powered personal branding tool for founders and creators. Generates content, bios, and positioning.",
+      "status": "active",
+      "health": 82,
+      "progress": 65,
+      "tech_stack": "React,Node.js,OpenAI,Stripe",
+      "milestones": [
+        {
+          "label": "MVP launch",
+          "done": true
+        },
+        {
+          "label": "Beta users onboarded",
+          "done": true
+        },
+        {
+          "label": "Monetization live",
+          "done": false
+        },
+        {
+          "label": "Reach 1k users",
+          "done": false
+        }
+      ],
+      "created_at": "2026-05-10T23:58:15.422Z"
+    },
+    {
+      "id": 2,
+      "name": "ChatBot Studio",
+      "category": "Dev Tool",
+      "description": "Visual no-code builder for custom AI chatbots with pluggable LLM backends and live preview.",
+      "status": "growth",
+      "health": 71,
+      "progress": 45,
+      "tech_stack": "Vue,Python,FastAPI,LangChain",
+      "milestones": [
+        {
+          "label": "Core builder complete",
+          "done": true
+        },
+        {
+          "label": "Slack & Discord integrations",
+          "done": false
+        },
+        {
+          "label": "Public launch",
+          "done": false
+        }
+      ],
+      "created_at": "2026-05-10T23:58:15.433Z"
+    },
+    {
+      "id": 3,
+      "name": "Portfolio Tracker",
+      "category": "Finance",
+      "description": "Personal investment dashboard to monitor ventures, asset performance, and milestone progress.",
+      "status": "early",
+      "health": 55,
+      "progress": 20,
+      "tech_stack": "React,Vite,SQLite,Express",
+      "milestones": [
+        {
+          "label": "Schema designed",
+          "done": true
+        },
+        {
+          "label": "CRUD API",
+          "done": false
+        },
+        {
+          "label": "Dashboard UI",
+          "done": false
+        },
+        {
+          "label": "Analytics view",
+          "done": false
+        }
+      ],
+      "created_at": "2026-05-10T23:58:15.433Z"
+    },
+    {
+      "id": 4,
+      "name": "robotics",
+      "category": "saaS",
+      "description": "12345",
+      "status": "early",
+      "health": 50,
+      "progress": 0,
+      "tech_stack": "React",
+      "milestones": [],
+      "created_at": "2026-05-11T00:02:24.446Z"
+    }
+  ],
+  "nextId": 5
+}
